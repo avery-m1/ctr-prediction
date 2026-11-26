@@ -1,0 +1,35 @@
+# 数据文件（数据集太大，不要提交到 GitHub）
+data/
+*.csv
+*.parquet
+*.feather
+*.zip
+*.gz
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# 模型与日志产物
+outputs/
+logs/
+*.pth
+*.pt
+*.ckpt
+*.log
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 环境变量
+.env
